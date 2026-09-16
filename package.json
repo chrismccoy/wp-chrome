@@ -1,0 +1,14 @@
+{
+  "name": "wp-chrome",
+  "version": "1.0.0",
+  "description": "Build pipeline for the WP Chrome WordPress theme",
+  "private": true,
+  "scripts": {
+    "build": "npx tailwindcss -i ./src/tailwind.css -o ./assets/css/theme.css --minify",
+    "watch": "npx tailwindcss -i ./src/tailwind.css -o ./assets/css/theme.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/forms": "^0.5.7",
+    "tailwindcss": "^3.4.0"
+  }
+}
